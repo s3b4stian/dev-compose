@@ -6,7 +6,7 @@ YELLOW='\e[93m'
 NC='\e[0m'
 
 ## Infection version
-VER_INFECTION=0.30.3
+VER_INFECTION=0.35.8
 
 cd /tmp/php_tools
 

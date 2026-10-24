@@ -18,9 +18,8 @@ RUN echo "ubuntu:ubuntu" | chpasswd
 ## Create required dirs
 RUN mkdir -p /run/php/ && mkdir /php_tools
 
-## PHP Configuration
-COPY ./conf/php.ini /etc/php/8.4/fpm/php.ini
-COPY ./conf/www.conf /etc/php/8.4/fpm/pool.d/www.conf
+## Configuration
+COPY ./etc /etc
 
 ## PHP tools
 COPY ./tools/* /php_tools
