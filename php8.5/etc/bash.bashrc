@@ -78,7 +78,7 @@ cat <<-EOF
    To run a command as administrator (user "root"), use "sudo <command>".
    See "man sudo_root" for details.
 
-   The password of ubunt users is "ubuntu"
+   The password of ubuntu users is "ubuntu"
 
 Tools available:
    phpstan
