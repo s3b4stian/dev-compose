@@ -1,8 +1,8 @@
 services:
-  dev_php_85:
-    container_name: dev_phpfpm_85
-    hostname: php85-dev-container
-    build: './php8.5/'
+  dev_php_86:
+    container_name: dev_phpfpm_86
+    hostname: php86-dev-container
+    build: './php8.6/'
     networks:
       - backend
     restart: always
