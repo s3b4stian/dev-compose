@@ -1,10 +1,11 @@
-FROM ubuntu:24.04
+FROM ubuntu:26.04
 
 ## install packages
 RUN apt-get update -y && \
-    apt-get install -yq software-properties-common wget && \
-    add-apt-repository -y ppa:ondrej/php && \
-    apt-get update -y
+    apt-get install -yq software-properties-common wget curl && \
+    curl -sSL https://packages.sury.org/php/README.txt > php_repo.sh  && \
+    chmod +x php_repo.sh && \
+    /bin/bash php_repo.sh
 
 ## separate layer
 RUN DEBIAN_FRONTEND=noninteractive apt-get install -yq apt-utils curl git sudo mysql-client postgresql-client \

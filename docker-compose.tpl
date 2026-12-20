@@ -13,6 +13,7 @@ services:
   dev_apache:
     container_name: dev_apache
     hostname: apache-dev-container
+    image: dev-compose-dev_apache:latest
     build: './www/'
     networks:
       - frontend
