@@ -5,8 +5,10 @@
 Docker Compose development environment for PHP.
 
 - Apache 2
+- PHP 8.3 via php-fpm
 - PHP 8.4 via php-fpm
 - PHP 8.5 via php-fpm
+- PHP 8.6 via php-fpm
 - Mysql 9
 - Postgresql 17
 - Mongodb + Express
@@ -36,7 +38,20 @@ git clone https://github.com/s3b4stian/dev-compose.git
 
 Before all need to build the environment
 ```bash
+# build default environment
 ./build.sh
+
+# build PHP 8.6 environment
+./build.sh 8.6
+
+# build PHP 8.5 environment
+./build.sh 8.5
+
+# build PHP 8.4 environment
+./build.sh 8.4
+
+# build PHP 8.3 environment
+./build.sh 8.3
 ```
 
 And finally start all
